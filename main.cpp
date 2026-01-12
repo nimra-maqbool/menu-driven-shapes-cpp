@@ -37,7 +37,8 @@ int main() {
 		solidIsoscelesTri();
 		solidEquilateralTri();
 	case 5:
-		default;
+    default:
+        cout<<"invalid value "<<endl;
 	}
     case 2:
     		int q;
@@ -63,7 +64,8 @@ int main() {
 		hollowIsoscelesTri();
 		hollowEquilateralTri();
 	case 5:
-		default;
+    default:
+        cout<<"invalid value" <<endl;
 	}
     return 0;
 }
